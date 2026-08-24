@@ -1,0 +1,6 @@
+{
+  "name": "Boulangerie Pierre Alix",
+  "description": "Minimal, editorial website for Boulangerie Pierre Alix — a family-run artisan bakery in London.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
